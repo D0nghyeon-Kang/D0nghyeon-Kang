@@ -37,7 +37,7 @@
 
 ### Tech Stack
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,kotlin,linux,arduino,figma&perline=7" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,kotlin,js,html,linux,arduino,figma&perline=9" />
 </p>
 <p align="left">
   <img src="https://img.shields.io/badge/KiCad-A8E6CF?style=for-the-badge&logo=kicad&logoColor=0D1117"/>
