@@ -36,10 +36,28 @@
 <!-- 맡았던 과제를 한 줄로 추가하세요. 예: - Built a payment API with Kotlin + Spring Boot -->
 
 ### Tech Stack
+**Languages & Web**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,kotlin,js,html,linux,arduino,figma&perline=9" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,kotlin,js,html,css&perline=7" />
 </p>
+
+**Frameworks & Tools**
 <p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,nextjs,sqlite,linux,githubactions,vercel,figma&perline=7" />
+</p>
+
+**Data & AI**
+<p align="left">
+  <img src="https://img.shields.io/badge/pandas-A8E6CF?style=for-the-badge&logo=pandas&logoColor=0D1117"/>
+  <img src="https://img.shields.io/badge/Streamlit-A8E6CF?style=for-the-badge&logo=streamlit&logoColor=0D1117"/>
+  <img src="https://img.shields.io/badge/Gemini%20API-A8E6CF?style=for-the-badge&logo=googlegemini&logoColor=0D1117"/>
+</p>
+
+**Hardware**
+<p align="left">
+  <img src="https://img.shields.io/badge/Arduino-A8E6CF?style=for-the-badge&logo=arduino&logoColor=0D1117"/>
+  <img src="https://img.shields.io/badge/ESP32-A8E6CF?style=for-the-badge&logo=espressif&logoColor=0D1117"/>
+  <img src="https://img.shields.io/badge/PlatformIO-A8E6CF?style=for-the-badge&logo=platformio&logoColor=0D1117"/>
   <img src="https://img.shields.io/badge/KiCad-A8E6CF?style=for-the-badge&logo=kicad&logoColor=0D1117"/>
   <img src="https://img.shields.io/badge/LTspice-A8E6CF?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEgMTJoNGwxLjUtNSAzIDEwIDMtMTAgMyAxMCAzLTEwIDEuNSA1aDMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBEMTExNyIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPgo="/>
 </p>
