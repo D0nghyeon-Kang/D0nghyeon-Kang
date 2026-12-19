@@ -38,16 +38,17 @@
 ### Tech Stack
 **Languages & Web**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,kotlin,js,html,css&perline=7" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,kotlin,js,ts,html,css&perline=8" />
 </p>
 
 **Frameworks & Tools**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,nextjs,sqlite,linux,githubactions,vercel,figma&perline=7" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,nextjs,sqlite,linux,githubactions,vercel,figma&perline=8" />
 </p>
 
 **Data & AI**
 <p align="left">
+  <img src="https://img.shields.io/badge/SQL-A8E6CF?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMEQxMTE3IiBzdHJva2Utd2lkdGg9IjIiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI4IiByeT0iMyIvPjxwYXRoIGQ9Ik00IDV2MTRjMCAxLjcgMy42IDMgOCAzczgtMS4zIDgtM1Y1Ii8+PHBhdGggZD0iTTQgMTJjMCAxLjcgMy42IDMgOCAzczgtMS4zIDgtMyIvPjwvc3ZnPgo="/>
   <img src="https://img.shields.io/badge/pandas-A8E6CF?style=for-the-badge&logo=pandas&logoColor=0D1117"/>
   <img src="https://img.shields.io/badge/Streamlit-A8E6CF?style=for-the-badge&logo=streamlit&logoColor=0D1117"/>
   <img src="https://img.shields.io/badge/Gemini%20API-A8E6CF?style=for-the-badge&logo=googlegemini&logoColor=0D1117"/>
